@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SweetNest 甜品店 | 巴斯克、提拉米苏与更多</title>
+    <meta name="description" content="SweetNest 甜品店：温馨暖色风，一起品尝巴斯克、提拉米苏、千层、马卡龙等手作甜点。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&family=Playfair+Display:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="SweetNest 甜品店 首页">SweetNest</a>
+        <nav class="nav">
+          <a href="#menu">菜单</a>
+          <a href="#story">关于</a>
+          <a href="#visit">到店/预定</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" aria-label="温馨横幅">
+      <img class="hero-bg" alt="温馨暖色烘焙与咖啡背景" src="https://images.unsplash.com/photo-1737796348807-e717a904d53e?auto=format&fit=crop&w=1600&q=80" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>一口暖意，甜进心里</h1>
+        <p>手作甜点每日新鲜出炉：巴斯克、提拉米苏、千层等，
+          用细腻与温度陪你度过每个小确幸。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#menu">浏览菜单</a>
+          <a class="btn ghost" href="#visit">到店/预定</a>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="menu" id="menu" aria-label="甜品菜单">
+        <div class="container">
+          <h2>本日精选</h2>
+          <p class="section-sub">偏暖的烘焙色，偏甜的松弛感。</p>
+          <div class="grid">
+            <!-- Basque Burnt Cheesecake -->
+            <article class="card">
+              <figure class="card-media">
+                <img src="https://images.unsplash.com/photo-1607914770021-82956c49ec03?auto=format&fit=crop&w=900&q=80" alt="巴斯克芝士蛋糕" />
+              </figure>
+              <div class="card-body">
+                <h3>巴斯克芝士蛋糕</h3>
+                <p class="desc">轻咸的芝香与焦糖外壳，入口即化的绵密。</p>
+                <div class="price">¥ 38 / 切</div>
+                <div class="card-actions">
+                  <button class="btn add" data-item="巴斯克芝士蛋糕">加入心愿单</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tiramisu -->
+            <article class="card">
+              <figure class="card-media">
+                <img src="https://images.unsplash.com/photo-1710106519622-8c49d0bcff2f?auto=format&fit=crop&w=900&q=80" alt="提拉米苏" />
+              </figure>
+              <div class="card-body">
+                <h3>提拉米苏</h3>
+                <p class="desc">马斯卡彭与咖啡的层次，轻盈而不失浓郁。</p>
+                <div class="price">¥ 36 / 份</div>
+                <div class="card-actions">
+                  <button class="btn add" data-item="提拉米苏">加入心愿单</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Mille Crepe -->
+            <article class="card">
+              <figure class="card-media">
+                <img src="https://images.unsplash.com/photo-1709089748312-b83b38b4a695?auto=format&fit=crop&w=900&q=80" alt="法式千层" />
+              </figure>
+              <div class="card-body">
+                <h3>法式千层</h3>
+                <p class="desc">一层一层叠出的耐心，奶香在口腔慢慢铺开。</p>
+                <div class="price">¥ 42 / 切</div>
+                <div class="card-actions">
+                  <button class="btn add" data-item="法式千层">加入心愿单</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Macaron -->
+            <article class="card">
+              <figure class="card-media">
+                <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=900&q=80" alt="马卡龙" />
+              </figure>
+              <div class="card-body">
+                <h3>马卡龙</h3>
+                <p class="desc">脆皮与夹馅的小确幸，莓果与抹茶口味可选。</p>
+                <div class="price">¥ 12 / 枚</div>
+                <div class="card-actions">
+                  <button class="btn add" data-item="马卡龙">加入心愿单</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pudding -->
+            <article class="card">
+              <figure class="card-media">
+                <img src="https://images.unsplash.com/photo-1702728109878-c61a98d80491?auto=format&fit=crop&w=900&q=80" alt="焦糖布丁" />
+              </figure>
+              <div class="card-body">
+                <h3>焦糖布丁</h3>
+                <p class="desc">丝滑蛋香与轻盈甜度，暖暖的治愈感。</p>
+                <div class="price">¥ 22 / 盅</div>
+                <div class="card-actions">
+                  <button class="btn add" data-item="焦糖布丁">加入心愿单</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Lemon Tart -->
+            <article class="card">
+              <figure class="card-media">
+                <img src="https://images.unsplash.com/photo-1543508185-225c92847541?auto=format&fit=crop&w=900&q=80" alt="柠檬塔" />
+              </figure>
+              <div class="card-body">
+                <h3>柠檬塔</h3>
+                <p class="desc">清新柠檬凝乳与酥塔皮，酸甜平衡得恰到好处。</p>
+                <div class="price">¥ 28 / 个</div>
+                <div class="card-actions">
+                  <button class="btn add" data-item="柠檬塔">加入心愿单</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Latte / Drinks -->
+            <article class="card">
+              <figure class="card-media">
+                <img src="https://images.unsplash.com/photo-1585494156145-1c60a4fe952b?auto=format&fit=crop&w=900&q=80" alt="拿铁咖啡" />
+              </figure>
+              <div class="card-body">
+                <h3>拿铁咖啡</h3>
+                <p class="desc">浅烘焙坚果香与牛奶的丝滑和弦。</p>
+                <div class="price">¥ 24 / 杯</div>
+                <div class="card-actions">
+                  <button class="btn add" data-item="拿铁咖啡">加入心愿单</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="story" id="story" aria-label="关于我们">
+        <div class="container story-inner">
+          <div class="story-text">
+            <h2>一间有温度的小店</h2>
+            <p>我们喜欢用朴实的原料，做有记忆点的味道：鸡蛋、黄油、面粉、奶油与四季水果，
+              每一道配方都经过漫长调整，只为把“刚刚好”的甜度留在你心里。</p>
+            <p>店里的色调偏暖，木纹与亚麻的细节，希望你在这里放慢一点点。</p>
+          </div>
+          <figure class="story-media">
+            <img src="https://images.unsplash.com/photo-1688105168395-914b622c4723?auto=format&fit=crop&w=1600&q=80" alt="木质与亚麻的温馨空间" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="visit" id="visit" aria-label="到店与预定">
+        <div class="container visit-inner">
+          <div class="visit-card">
+            <h3>到店品尝</h3>
+            <p>每日 10:00 – 20:30</p>
+            <p>广州市 · 天河区 · 某某路 88 号</p>
+          </div>
+          <div class="visit-card">
+            <h3>预定与定制</h3>
+            <p>整模蛋糕需提前 24 小时下单</p>
+            <p>电话 / 微信：<a href="tel:13800000000">138‑0000‑0000</a></p>
+          </div>
+          <div class="visit-card">
+            <h3>外送服务</h3>
+            <p>3 公里内可配送（平台/私聊可选）</p>
+            <p>保温保鲜包装，安心到手</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> SweetNest 甜品店 · 图片来源 <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></div>
+        <div class="footer-links">
+          <a href="#top">回到顶部</a>
+          <a href="#menu">菜单</a>
+          <a href="#story">关于</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>

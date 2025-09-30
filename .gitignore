@@ -1,0 +1,6 @@
+# Server logs and process files
+.http*.log
+.http*.pid
+
+# IDE
+.vscode/
